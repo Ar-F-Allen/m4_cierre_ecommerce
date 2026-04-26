@@ -1,0 +1,130 @@
+
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #f4f6f9;
+}
+
+.header {
+    background:white;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+.top-bar {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.carrito {
+    background: #111;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#contador {
+    background: red;
+    padding: 3px 8px;
+    border-radius: 50%;
+}
+
+
+#buscador {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+#contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /*diseño responsivo sin usar bootstrap*/
+    gap: 15px;
+    padding: 20px ;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* 🔥 clave */
+    min-height: 320px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.tarjeta img {
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.tarjeta h3 {
+    font-size: 14px;
+    height: 40px;
+    overflow: hidden;
+}
+
+.tarjeta p {
+    font-weight: bold;
+    font-size: 18px;
+    color: #28a745;
+}
+
+
+button {
+    margin-top: auto;
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #111;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #333;
+}
+
+#btn-arriba {
+    position: fixed;
+    bottom: 14px;
+    right: 15px; 
+    width: 40px; /* más pequeño */
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #111;
+    color: rgb(175, 255, 157);
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+}
